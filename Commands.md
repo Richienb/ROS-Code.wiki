@@ -56,7 +56,18 @@ ___
 ### Stores the specified value in the variable ros_stored
 ### Usage:
     ros.store(value)
-
+___
+## wait_time(time)
+### Pauses the shell when executed for the amount in seconds provided
+### Usage:
+    ros.wait_time(seconds)
+___
+## wait_enter(time)
+### Pauses the shell when executed until the enter key has been pressed
+### Usage:
+    ros.wait_time(seconds)
+___
+___
 # Debug Commands:
 ## debug_varglobal()
 Makes the variables ros_output and ros_stored global
