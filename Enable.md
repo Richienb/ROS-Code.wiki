@@ -1,12 +1,11 @@
 ## Enable It In Python
-### To Enable ROS Code, Type The Following In Your Python Shell Or Code Editor (IDLE) At The Top
+### To Enable ROS Code, Type The Following In Your Python Shell Or Code Editor (IDLE) At The Top Of The Code
 ___
 ### Normal Method:
 - Type in the IDLE or Shell: **import ros**
 - To execute a command, type **ros.[the_command]**
 - Usage Example:
-
-    ros.message_print('Hello World')
+> ros.message_print('Hello World')
 ___
 ### Don't use the *ros* prefix:
 - Type in the IDLE or Shell: **from ros import \***
