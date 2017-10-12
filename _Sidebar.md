@@ -2,7 +2,8 @@
 ## [[Home|Wiki-Home]]
 ___
 # Installation
-### Coming Soon
+## [[Install|Installation]]
+## [[Enable|Enable]]
 ___
 # User Commands
 ## [[Definitions|Definitions]]
