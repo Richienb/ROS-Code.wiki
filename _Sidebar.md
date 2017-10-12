@@ -3,3 +3,5 @@
 # User Commands
 ## [[Definitions|Definitions]]
 ## [[Usages|Usages]]
+# Debug Commands
+## [[Definitions|Debug-Definitions]]
