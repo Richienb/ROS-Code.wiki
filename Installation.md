@@ -1,6 +1,7 @@
-# Before starting, ensure you have installed and enabled ROS Code:
-## Install:
-### Download the installer from the official download page at <http://www.ros-code.ga>
+# Instructions To Install ROS Code:
+1 Go To [This](https://github.com/Richienb/ROS-Code/releases) Page
+2 Find The "Latest Release" Version
+3. Download The *zip* or *tar.gz*
 ## Enable:
 ### Normal method:
 Type in The IDLE or Shell: import ros
