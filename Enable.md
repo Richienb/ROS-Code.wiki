@@ -1,5 +1,5 @@
-## Enable It In Python
-### To Enable ROS Code, Type The Following In Your Python Shell Or Code Editor (IDLE) At The Top Of The Code
+## Enable ROS Code In Python
+To Enable ROS Code, Type The Following In Your Python Shell Or Code Editor (IDLE) At The Top Of The Code
 ___
 ### Normal Method:
 - Type in the IDLE or Shell: **import ros**
