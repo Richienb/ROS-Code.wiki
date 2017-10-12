@@ -7,7 +7,7 @@ ___
 ## equation(operation, firstnum, secondnum, argument)
 ### Solve A Maths Equation
 ___
-## ThrowError(ErrorText)
+## throwerror(errortext)
 ### Throw A Runtime Error
 ___
 ## store(value)
