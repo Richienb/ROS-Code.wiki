@@ -1,2 +1,2 @@
 # User Commands
-[[Definitions|Definitions]]
+## [[Definitions|Definitions]]
