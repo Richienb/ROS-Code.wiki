@@ -4,7 +4,6 @@
 ___
 ## debugstate(State)
 ### Enable Or Disable Debug Mode
-## Note:
 ### Possible Variables For "State"
 - Enable
 - Disable
