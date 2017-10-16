@@ -12,5 +12,6 @@ ___
 ### 2. [[Enable|Enable]]
 ### 3. [[Definitions Of Commands|Definitions]]
 ### 4. [[Usages Of Commands|Usages]]
+### 5. [[Troubleshooting|Troubleshooting]]
 ___
 > Created By Richie Bendall
