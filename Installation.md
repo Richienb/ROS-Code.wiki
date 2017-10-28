@@ -1,6 +1,6 @@
 # Instructions To Install ROS Code:
 ### Click To Scroll To Section:
-### Windows | Other OS [[windows|#windows]]
+### Windows | [Other OS](https://github.com/Richienb/ROS-Code/wiki/Installation#other-os)
 ___
 ## Windows:
 ### Download The Installer By Clicking The Button Below:
