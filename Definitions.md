@@ -1,6 +1,7 @@
 # Definitions Of User Commands:
 ### All Of The User Commands With The Definitions Of Each Of Them
 ___
+
 | Command | Usage | Tip |
 |:--------|:------|:----|
 |isprime(number)|Check If A Number Is A Prime Number| |
@@ -26,3 +27,50 @@ ___
 |squareroot(number)|Find The Squareroot Of A Number| |
 |average(numbers, type='mean')|Do An Average Command|mean can be changed to mean, mode, median, mix, max or range|
 |throwerror(errortext)|Throw A Runtime Error| |
+|store(value)|Store A Value In The ros_stored Variable| |
+|delay(seconds)|Delay For A Specific Amount Of Seconds| |
+|wait_enter()|Waits For The User To Press Enter| |
+|convertstring(value)|Convert A Variable To A String| |
+|opposite(boolean)|Return The Opposite Of A Boolean| |
+|isdecimal(value)|Check If A Number Is A Decimal| |
+|isstring(variable)|Check If A Variable Is A String| |
+|istype(variable, typeexpected)|Check If A Variable Is A Specific Type|typeexpected can be changed to anything(string, integer, float...)|
+|isinteger(value)|Check If A Number Is An Integer (Full Number)| |
+|isboolean(value)|Check For A Boolean| |
+|isnumber(value)|Check If A Value Is Convertable To A Number (Decimal And Integer)| |
+|iseven(number)|Check If A Number Is Even| |
+|isodd(number)|Check If A Number Is Odd| |
+|isempty(variable)|Check If A Variable Is Empty| |
+|isinfinite(variable)|Check If A Variable Is Infinite| |
+|length(value)|Find The Length Of A Value| |
+|cowsay(text='', align='centre')|Simulate A Cow Saying Text|align can be changed to left, centre(or center) and right.|
+|getletter(variable, letternumber)|Get The Corresponding Letter In A String|Change letternumber to get the corresponding letter in that place for example if variable is Hello World and letternumber is 2 you will get e.|
+|chancegame(gamename='dice')|Play A Chance Game|You can also play dice, coin and truth.|
+|onlist(list, item)|Check If Something Is On The List| |
+|charlimit()|Get The Character Limit| |
+|unilimit()|Get The Highest Unicode Value| |
+|platform()|Get The Current Platform| |
+|less_or_equal(number)|Get The Largest Integer Less Than Or Equal To| |
+|jointext(firststring, secondstring)|Join Two Strings| |
+|dirtool(operation, directory)|Tools For Directories (If Exists, Make And Delete)|operation can be changed to exists, make and delete.|
+|filedownload(source, destination)|Download A File| |
+|file(operation, path)|Tools For Files (If Exists, Make And Delete)|operation can be changed to exists, make and delete.|
+|text(operation, path, argument)|Tools For Text Files|argument can be changed to the text you want to use and operation can be changed to write or append.|
+|about()|About Information| |
+|convertbinary(value, argument)|Convert Text To Binary Form|argument can be to or from.|
+|reversetext(text, ignoretype=False)|Make The Text Forwards Or Backwards|If you change ignoretype=False to True you will be given a string even if your number is not a string(for example an integer).|
+|convertbase(number, base=10)|Convert A Base 10 Number To A Custom Base| |
+|convertsymbol(value, command)|Convert A ASCII Value To A Symbol|command can be changed to from and to.|
+|gettype(value)|Get The Type Of A Value| |
+|availchar(charactertype)|Get All Available Charaters For A Type|charactertype can be letters, lowercase, uppercase, digits, hexdigits, punctuation, printable and whitespace.|
+|yearlimit(limittype)|Get Maximum And Minimum Years|This is the maximum and minimum years your computer can handle before breaking. limittype can be changed to min and max.|
+|timezone()|Get The Timezone Code| |
+|randomnum(minimum, maximum)|Get A Random Number| |
+|openurl(url)|Open A Link In A Webbrowser| |
+|newwindow(url)|Open A Link In A New Window Of A Webbrowser| |
+|newtab(url)|Open A Link In A New Tab Of A Webbrowser| |
+|getbrowser()|Get The Name Of The Browser Currently Being Used| |
+|randomstr(valuelist)|Choose A Random Item From A List| |
+|timesince()|Get The Time Since 00:00 On 1 January 1970| |
+|userinput(prompttext)|Get User input|The user will be prompted with prompttext and their response will be returned.|
+|licence(raw=False)|Licence Information|If you change raw=False to True then icons will not be displayed.
