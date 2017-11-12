@@ -1,14 +1,10 @@
-# Main Pages
-## [[Home|Wiki-Home]]
+### Main Pages
+- [[Home|Wiki-Home]]
 ___
-# Installation
-## [[Install|Installation]]
-## [[Enable|Enable]]
+### Installation
+- [[Install|Installation]]
+- [[Enable|Enable]]
 ___
-# User Commands
-## [[Definitions|Definitions]]
-## [[Usages|Usages]]
-## [[Troubleshooting|Troubleshooting]]
-___
-# Debug Commands
-## [[Definitions|Debug-Definitions]]
+### User Commands
+- [[Definitions|Definitions]]
+- [[Troubleshooting|Troubleshooting]]
