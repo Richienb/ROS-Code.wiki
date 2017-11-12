@@ -11,8 +11,7 @@ ___
 ### 1. [[Install|Installation]]
 ### 2. [[Enable|Enable]]
 ### 3. [[Definitions Of Commands|Definitions]]
-### 4. [[Usages Of Commands|Usages]]
-### 5. [[Troubleshooting|Troubleshooting]]
+### 4. [[Troubleshooting|Troubleshooting]]
 ___
 ## For Developers:
 ### Download The Source Code Via [Sourceforge](https://sourceforge.net/p/richienb-ros-code)
