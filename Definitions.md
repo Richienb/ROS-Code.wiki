@@ -63,7 +63,10 @@ ___
 |convertsymbol(value, command)|Convert A ASCII Value To A Symbol|command can be changed to from and to.|
 |gettype(value)|Get The Type Of A Value| |
 |availchar(charactertype)|Get All Available Charaters For A Type|charactertype can be letters, lowercase, uppercase, digits, hexdigits, punctuation, printable and whitespace.|
-|yearlimit(limittype)|Get Maximum And Minimum Years|This is the maximum and minimum years your computer can handle before breaking. limittype can be changed to min and max.|
+|wordvalue(word)|Get The Value Of A Word| |
+|textbetween(variable, firstnum=None, secondnum=None, type='regular')|Get The Text Between Two Parts|You can change type='regular' to regular, toend or tostart.|
+|letternum(letter)|Get The Number Corresponding To A Letter| |
+|yearlimit(limittype)|Get Maximum And Minimum Years|This is the maximum and minimum years your computer can handle before crashing. limittype can be changed to min and max.|
 |timezone()|Get The Timezone Code| |
 |randomnum(minimum, maximum)|Get A Random Number| |
 |openurl(url)|Open A Link In A Webbrowser| |
