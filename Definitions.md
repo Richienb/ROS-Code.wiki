@@ -47,7 +47,7 @@ ___
 |length(value)|Find The Length Of A Value| |
 |cowsay(text='', align='centre')|Simulate A Cow Saying Text|align can be changed to left, centre(or center) and right.|
 |getletter(variable, letternumber)|Get The Corresponding Letter In A String|Change letternumber to get the corresponding letter in that place for example if variable is Hello World and letternumber is 2 you will get e.|
-|chancegame(gamename='dice')|Play A Chance Game|You can also play dice, coin and truth.|
+|chancegame(gamename='dice')|Play A Chance Game|You can also play dice, coin, truth and yes.|
 |onlist(list, item)|Check If Something Is On The List| |
 |charlimit()|Get The Character Limit| |
 |unilimit()|Get The Highest Unicode Value| |
