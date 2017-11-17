@@ -38,8 +38,10 @@ ___
 |isinteger(value)|Check If A Number Is An Integer (Full Number)| |
 |isboolean(value)|Check For A Boolean| |
 |isnumber(value)|Check If A Value Is Convertable To A Number (Decimal And Integer)| |
-|iseven(number)|Check If A Number Is Even| |
-|isodd(number)|Check If A Number Is Odd| |
+|case(variable, argument='uppercase')|Change The Casing Of Text| |
+|numprop(value, propertyexpected)|Check If A Number Is A Type|propertyexpected can be changed to triangular, square, cube, even, odd, positive, negative and zero|
+|posnegtoggle(number)|Toggle A Number Between Positive And Negative| |
+|difference(num1, num2)|Find The Difference Between 2 Numbers| |
 |isempty(variable)|Check If A Variable Is Empty| |
 |isinfinite(variable)|Check If A Variable Is Infinite| |
 |length(value)|Find The Length Of A Value| |
