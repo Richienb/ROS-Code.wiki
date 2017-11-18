@@ -1,1 +1,1 @@
-### Copyright (C) Richie Bendall 2017
+### Copyright © Richie Bendall 2017
