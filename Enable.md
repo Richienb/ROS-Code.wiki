@@ -23,8 +23,8 @@ ___
 - Type in the IDLE or Shell: `from ros import [specific_command]`
 - Usage Example:
 ```python
-from ros import store
-store('Hello World')
+from ros import message_print
+message_print('Hello World')
 ```
 ___
 ### Use a *different* command prefix other than *ros*
@@ -32,7 +32,7 @@ ___
 - Usage Example:
 ```python
 import ros as tools
-tools.store('Hello World')
+tools.message_print('Hello World')
 ```
 ___
 ### Enable only a specific command and *rename* it:
