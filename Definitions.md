@@ -22,6 +22,7 @@ ___
 |dayofweek(day, month, year, format=True)|Get The Day Of The Week For A Specific Day|format=True can be changed to False to return the day id instead of the day name for example 1, 2, 3, 4, 5 for Monday, Tuesday, Wednesday, Thursday, Friday.|
 |leapyear(year, querytype='is')|Check If A Year Is A Leap Year|querytype='is' can be changed to is to check if a year is a leap year and closest to find how many years after or before the closest leap year.|
 |tokhex(length=10, urlsafe=False)|Return A Random String In Hexadecimal|Changing length=10 to another number changes the length of the random string and change urlsafe=False to True will make the random string URL-safe.|
+|face(facetype='smiley')|Show A Type Of Face|facetype='smiley' can be changed to smiley, straight or sad|
 |constant(constanttype)|Get A Constant|constanttype can be changed to pi, e, tau, inf or nan|
 |power(number, power)|Find The Power Of A Number| |
 |squareroot(number)|Find The Squareroot Of A Number| |
