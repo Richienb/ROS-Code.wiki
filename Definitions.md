@@ -9,6 +9,7 @@ ___
 |splitstring(string, split_character=' ')|Split A String|Change split_character=' ' to the character you want to split your string by.|
 |sort(list, key=None)|Sort A List|Change key=None to customize the sorting otherwise it will be sorted in alphabetical order.|
 |pykeyword(operation='list', keywordtotest=None)|Check If A Keyword Relates To Python|operation='list' can be changed to 'list' or 'check'. If You want to check if a keyword relates to python change the operation to 'check' and enter the keyword you want to check in keywordtotest=None.|
+|isfib(number)|Check If A Number Is In The Fibonacci Sequence| |
 |bintobool(integer)|Convert 0 Or 1 To False Or True|Change integer to 0 to get True And 1 to get False.|
 |modulereload(modulename)|Reload A Module| |
 |exitexecution(arguments=None)|Exit The Execution|Change arguments=None to use custom arguments.|
@@ -39,7 +40,8 @@ ___
 |isinteger(value)|Check If A Number Is An Integer (Full Number)| |
 |isboolean(value)|Check For A Boolean| |
 |isnumber(value)|Check If A Value Is Convertable To A Number (Decimal And Integer)| |
-|case(variable, argument='uppercase')|Change The Casing Of Text| |
+|happybirthday(person)|Sing Happy Birthday| |
+|case(variable, argument='uppercase')|Change The Casing Of Text|argument='uppercase' can be changed to uppercase, lowercase and sentence|
 |numprop(value, propertyexpected)|Check If A Number Is A Type|propertyexpected can be changed to triangular, square, cube, even, odd, positive, negative and zero|
 |posnegtoggle(number)|Toggle A Number Between Positive And Negative| |
 |difference(num1, num2)|Find The Difference Between 2 Numbers| |
