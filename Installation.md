@@ -5,7 +5,7 @@ ___
 ## Windows:
 ### Download The Installer By Clicking The Button Below:
 
-[![Download Windows Installer](https://raw.githubusercontent.com/Richienb/ROS-Code/master/wiki/download.png)](http://www.mediafire.com/file/yr8lt1njilkor22/ROS+Code+File+Fetcher.exe)
+[![Download Windows Installer](https://img.shields.io/badge/Click%20Here%20To-Download%20For%20Free-blue.svg?style=for-the-badge)](http://www.mediafire.com/file/yr8lt1njilkor22/ROS+Code+File+Fetcher.exe)
 
 By Clicking **Download Now!** You Will Download The ROS Code Installer Version 1.1
 
@@ -25,6 +25,7 @@ Example: *C:\Documents and Settings\All Users\Application Data\Python\Lib\site-p
 |Use The Latest Commit Of ROS Code|Use A Custom Version Of ROS Code Other Than Canary|
 
 5. Type-Specific Instructions:
+
    i. Using *Canary - Latest Commit* \
 Check The Build Status. It Should Look Something Like This:
 [![Build Status](https://travis-ci.org/Richienb/ROS-Code.svg?branch=master)](https://travis-ci.org/Richienb/ROS-Code) \
@@ -39,6 +40,7 @@ Go To The [Releases](https://github.com/Richienb/ROS-Code/releases) Or The [Rele
 Type In The Version ID (The Latest Stable Version Is: [![Latest Stable Version](https://img.shields.io/github/release/Richienb/ROS-Code.svg)](https://github.com/Richienb/ROS-Code/releases)) Into The Version Box. The Icon Beside It Should Become A Green Tick. If Not, Try Another Version.
 
 6. Press Install
+
 If You Get The Message: *Installation Successful* That Means Your Installation Was Successful.
 
 ___
