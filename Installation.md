@@ -47,9 +47,9 @@ ___
 ## Other OS:
 1. Go To [This](https://github.com/Richienb/ROS-Code/releases) Page
 1. Find The "Latest Release" Version (Or Pre-Release If It Is Later Than The Latest Release And You Want To Try It Out)
-1. Download The *zip* or *tar.gz*
+1. Download The *.zip* file (Clone or download >> Download Zip)
 1. Find Your Python Install Directory
 1. In The Install Directory, Go To *Lib* Then *site-packages*
-1. Open Your Zip File
+1. Open The Zip File
 1. Move ros.py To The *site-packages* Directory
 1. Done!
